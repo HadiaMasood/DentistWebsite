@@ -7,7 +7,7 @@ export default function WhyUs() {
         <div className="why-vis">
           <div className="why-box why-box-img">
             <img
-              src="/images/why-us.png"
+              src={`${import.meta.env.BASE_URL}images/why-us.png`}
               alt="Modern dental operating room"
               className="why-img"
             />

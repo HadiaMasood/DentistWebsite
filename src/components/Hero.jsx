@@ -53,7 +53,7 @@ export default function Hero() {
       <div className="hero-visual">
         <div className="hero-illus">
           <img
-            src="/images/hero.png"
+            src={`${import.meta.env.BASE_URL}images/hero.png`}
             alt="Modern dental clinic"
             className="hero-img"
           />
